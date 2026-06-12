@@ -1,0 +1,14 @@
+appId: com.sticky-notes.app
+productName: Sticky Notes
+directories:
+  output: release
+files:
+  - dist/**/*
+  - src/**/*
+  - package.json
+asar: true
+win:
+  target: portable
+  icon: icon.ico
+portable:
+  artifactName: StickyNotes.exe

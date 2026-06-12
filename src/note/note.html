@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>便签</title>
+  <link rel="stylesheet" href="note.css">
+  <script src="marked.min.js"></script>
+</head>
+<body>
+  <div class="note-container">
+    <div class="drag-region">
+      <div class="title-display" id="titleDisplay"></div>
+    </div>
+    <div class="toolbar">
+      <button id="editBtn" class="tool-btn active">编辑</button>
+      <button id="viewBtn" class="tool-btn">预览</button>
+      <button id="minimizeBtn" class="tool-btn-mini" title="最小化">─</button>
+      <button id="closeBtn" class="tool-btn-close" title="关闭">✕</button>
+    </div>
+    <div class="content-area">
+      <textarea id="editor" class="editor" placeholder="用 Markdown 写便签..."></textarea>
+      <div id="preview" class="preview markdown-body"></div>
+    </div>
+  </div>
+  <script src="note.js"></script>
+</body>
+</html>

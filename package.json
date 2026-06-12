@@ -1,0 +1,31 @@
+{
+  "name": "sticky-notes",
+  "version": "1.0.0",
+  "description": "Markdown Desktop Sticky Notes",
+  "main": "dist/main/main.js",
+  "scripts": {
+    "build": "tsc",
+    "copy": "powershell -Command \"Copy-Item 'src/manager/*' 'dist/manager/' -Force; Copy-Item 'src/note/*' 'dist/note/' -Force; Copy-Item 'src/preload/*.js' 'dist/preload/' -Force; Copy-Item 'icon.ico' 'dist/icon.ico' -Force\"",
+    "start": "npm run build && npm run copy && electron .",
+    "dev": "tsc && npm run copy && electron .",
+    "pack": "npm run build && npm run copy && electron-builder --dir",
+    "dist": "npm run build && npm run copy && electron-builder"
+  },
+  "keywords": [
+    "electron",
+    "sticky-notes",
+    "markdown"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/electron": "^1.4.38",
+    "@types/node": "^20.11.0",
+    "electron": "^28.1.0",
+    "electron-builder": "^26.15.2",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "marked": "^11.1.1"
+  }
+}
